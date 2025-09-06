@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      src="https://kit.fontawesome.com/4944d1a17e.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="/style.css" />
+    <title>My Bio Page</title>
+  </head>
+  <body>
+    <a href="#main" class="skip-link"> Skip to Content</a>
+    <!-- This is an header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <h1 class="site-title">Praise Oluwasakin</h1>
+        <button class="nav-toggle" aria-label="Toggle Navigation"></button>
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <ul>
+            <li><a href="#" aria-label="Whatsapp">Whatsapp</a></li>
+            <li><a href="#" aria-label="Linkedin">LinkedIn</a></li>
+            <li><a href="#" aria-label="Github">GitHub</a></li>
+            <li><a href="#" aria-label="Facebook">Facebook</a></li>
+            <li>
+              <a href="https://x.com/mayorcodes?s=21" aria-label="Twitter"
+                >TWITTER</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- this is the main section -->
+    <main id="main" class="container">
+      <!-- intro -->
+      <section class="intro">
+        <div class="media">
+          <img
+            src="/images/image.jpeg"
+            style="height: 50vh"
+            alt="Picture of Praise Oluwasakin"
+          />
+        </div>
+        <div class="intro-copy">
+          <p class="lead">
+            Hello , I'm Praise Oluwasakin and im a part 4 student of Building
+            Department. I am learning frontend development. i enjoy coding,
+            music and so on
+          </p>
+        </div>
+      </section>
+      <section class="skills">
+        <h2>My Skills</h2>
+        <div class="table-wrap" aria-hidden="false">
+          <table border="1">
+            <caption>
+              Skills and Proficiency
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">SKILL</th>
+                <th scope="col">LEVEL</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>HTML</td>
+                <td>Intermediate</td>
+              </tr>
+              <tr>
+                <td>CSS</td>
+                <td>Intermediate</td>
+              </tr>
+              <tr>
+                <td>JavaScript</td>
+                <td>Beginner</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="contact">
+        <h2>Contact Me</h2>
+        <form class="contact-form" action="#">
+          <label for="yourname">Please enter your name</label>
+          <input
+            type="text"
+            id="name"
+            name="yourname"
+            placeholder="Your Name"
+            required
+          />
+          <br />
+          <label for="email">Please fill in your Email</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Email"
+            required
+          />
+          <br />
+          <label for="message">Leave me a message</label>
+          <br />
+          <textarea name="message" id="message" required></textarea>
+          <br />
+          <button type="submit">SUBMIT</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2024 Praise Oluwasakin. All rights reserved.</p>
+    </footer>
+    <script src="/script.js" defer></script>
+  </body>
+</html>
